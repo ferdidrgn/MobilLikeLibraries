@@ -1,0 +1,8 @@
+# XML dosyalarını dil istatistiklerinden çıkar
+*.xml linguist-detectable=false
+
+# Gradle dosyaları da hariç tut
+*.gradle linguist-detectable=false
+
+# Kotlin dosyaları öncelikli
+*.kt linguist-language=Kotlin
